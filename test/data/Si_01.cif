@@ -1,0 +1,101 @@
+data_xcalibur
+_audit_creation_date           2025-09-08
+_audit_creation_method         'CrysAlisPro 1.171.39.8e (Rigaku OD, 2015)'
+_computing_data_collection     'CrysAlisPro 1.171.39.8e (Rigaku OD, 2015)'
+_computing_cell_refinement     'CrysAlisPro 1.171.39.8e (Rigaku OD, 2015)'
+_computing_data_reduction      'CrysAlisPro 1.171.39.8e (Rigaku OD, 2015)'
+_cell_length_a                  5.43037(8) 
+_cell_length_b                  5.43037(8) 
+_cell_length_c                  5.43037(8) 
+_cell_angle_alpha               90.0 
+_cell_angle_beta                90.0 
+_cell_angle_gamma               90.0 
+_cell_volume                    160.136(4) 
+_cell_formula_units_Z           9
+_cell_measurement_reflns_used   706
+_cell_measurement_theta_min     6.4990
+_cell_measurement_theta_max     63.2990
+_cell_oxdiff_length_a                  5.4331(6) 
+_cell_oxdiff_length_b                  5.4240(6) 
+_cell_oxdiff_length_c                  5.4340(2) 
+_cell_oxdiff_angle_alpha               90.110(7) 
+_cell_oxdiff_angle_beta                90.094(7) 
+_cell_oxdiff_angle_gamma               90.064(9) 
+_cell_oxdiff_volume                    160.14(3) 
+_cell_oxdiff_measurement_reflns_used   706
+_exptl_absorpt_correction_T_min                   0.47222
+_exptl_absorpt_correction_T_max                   1.00000
+_exptl_absorpt_correction_type            multi-scan
+_exptl_absorpt_process_details
+;
+CrysAlisPro 1.171.39.8e (Rigaku Oxford Diffraction, 2015)
+Empirical absorption correction using spherical harmonics,
+ implemented in SCALE3 ABSPACK scaling algorithm.
+;
+_oxdiff_exptl_absorpt_empirical_full_min           0.722
+_oxdiff_exptl_absorpt_empirical_full_max           1.820
+_oxdiff_exptl_absorpt_empirical_details
+;
+Empirical correction (ABSPACK) includes:
+- Absorption correction using spherical harmonics
+- Frame scaling
+- Detector area scaling
+;
+_diffrn_source 'fine-focus sealed X-ray tube'
+_diffrn_source_type 'Enhance (Mo) X-ray Source'
+_diffrn_radiation_probe x-ray
+_diffrn_radiation_type 'Mo K\a'
+_diffrn_radiation_wavelength 0.71073
+_diffrn_radiation_monochromator graphite
+_diffrn_measurement_device 'four-circle diffractometer'
+_diffrn_measurement_device_type 'XtaLAB Pro: Kappa single'
+_diffrn_detector 'CCD plate'
+_diffrn_reflns_number 964
+_diffrn_reflns_av_R_equivalents 0.0313
+_diffrn_reflns_av_sigmaI/netI 0.0349
+_diffrn_reflns_limit_h_min -13
+_diffrn_reflns_limit_h_max 11
+_diffrn_reflns_limit_k_min -6
+_diffrn_reflns_limit_k_max 13
+_diffrn_reflns_limit_l_min -13
+_diffrn_reflns_limit_l_max 6
+_diffrn_reflns_theta_min 6.5082
+_diffrn_reflns_theta_max 63.4933
+_diffrn_measured_fraction_theta_max 1.0000
+_diffrn_reflns_theta_full 62.4522
+_diffrn_measured_fraction_theta_full 1.0000
+_diffrn_orient_matrix_type 'CrysAlisPro convention (1999,Acta A55,543-557)'
+_diffrn_orient_matrix_UB_11       0.1132738000
+_diffrn_orient_matrix_UB_12       0.0648130000
+_diffrn_orient_matrix_UB_13       0.0068286000
+_diffrn_orient_matrix_UB_21       0.0639933000
+_diffrn_orient_matrix_UB_22      -0.1134257000
+_diffrn_orient_matrix_UB_23       0.0103763000
+_diffrn_orient_matrix_UB_31       0.0108476000
+_diffrn_orient_matrix_UB_32      -0.0059047000
+_diffrn_orient_matrix_UB_33      -0.1299376000
+_diffrn_measurement_details
+;
+List of Runs (angles in degrees, time in seconds):
+
+  # Type    Start    End  Width  t~exp~   \w     \q     \k     \f   Frames
+--------------------------------------------------------------------------
+  1  \w    -20.00  39.00   0.50   10.00    --    0.00 -82.00 -30.00  118
+  2  \w    -62.00 -26.00   0.50   10.00    --    0.00 -82.00 -30.00   72
+  3  \w     22.00 123.00   0.50   20.00    --   85.00 -82.00-150.00  202
+  4  \w     74.00 114.00   0.50   20.00    --   85.00 -61.00 -90.00   80
+  5  \w     11.00  71.00   0.50   20.00    --   85.00 -61.00 -90.00  120
+  6  \w     15.00 123.00   0.50   20.00    --   85.00   0.00 150.00  216
+;
+_diffrn_measurement_method '\w scans'
+_symmetry_space_group_name_H-M_alt 'F 41/d -3 m (Origin at -1)'
+_symmetry_space_group_name_H-M 'F 41/d -3 2/m (Origin at -1)'
+_symmetry_cell_setting cubic
+_space_group_IT_number 227
+_space_group_crystal_system cubic
+_space_group_name_H-M_alt 'F 41/d -3 m (Origin at -1)'
+_reflns_odcompleteness_completeness		100.00
+_reflns_odcompleteness_theta		62.45
+_reflns_odcompleteness_iscentric		1
+_chemical_oxdiff_formula Si
+_chemical_oxdiff_usercomment 'room t'
